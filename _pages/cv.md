@@ -1,4 +1,5 @@
 ---
+published: false   # template example, hidden from the site
 layout: cv
 title: CV
 permalink: /cv/

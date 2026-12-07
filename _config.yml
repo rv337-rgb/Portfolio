@@ -17,6 +17,10 @@ description              : "Mechanical engineering student at Cornell. I design,
 theme: jekyll-theme-minimal
 color_scheme: light # light/default, dark, aqua, or desert
 
+# Switches for parts of the site that are not ready yet. Set to true to show them.
+show_portrait: false   # the picture on the home page (assets/images/profile-pic.jpg)
+show_cv: false         # the CV page and its links
+
 sass:
   style: compressed
 
@@ -48,4 +52,8 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor/
+  # Template placeholders, kept out of the site until replaced with my own.
+  # Remove these two lines when show_portrait / show_cv are switched on.
+  - assets/images/profile-pic.jpg
+  - assets/CV.pdf
 

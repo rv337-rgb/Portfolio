@@ -1,4 +1,5 @@
 ---
+published: false   # template example, hidden from the site
 layout: project
 title: Radio CAD Rendering
 description: Advanced CAD Project

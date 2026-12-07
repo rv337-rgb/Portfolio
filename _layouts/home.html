@@ -9,13 +9,17 @@ layout: default
   <div class="hero-text">
     <h1>{{ site.name }}</h1>
     <p class="lede">{{ site.description }}</p>
+    {% if site.projects.size > 0 or site.show_cv %}
     <p class="hero-links">
-      <a href="{{ "/projects/" | relative_url }}">See my work</a>
-      <a href="{{ "/cv/" | relative_url }}">Read my CV</a>
+      {% if site.projects.size > 0 %}<a href="{{ "/projects/" | relative_url }}">See my work</a>{% endif %}
+      {% if site.show_cv %}<a href="{{ "/cv/" | relative_url }}">Read my CV</a>{% endif %}
     </p>
+    {% endif %}
   </div>
+  {% if site.show_portrait %}
   <img class="hero-portrait" src="{{ "/assets/images/profile-pic.jpg" | relative_url }}"
        alt="Portrait of {{ site.name }}">
+  {% endif %}
 </div>
 
 {% if site.projects.size > 0 %}

@@ -1,4 +1,5 @@
 ---
+published: false   # template example, hidden from the site
 layout: project
 title: Analysis of Functions
 description: Class project with Graphs
