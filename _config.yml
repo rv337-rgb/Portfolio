@@ -11,7 +11,7 @@ title                    : Rafael Crisanto
 name                     : Rafael Crisanto
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. I design, build and test mechanisms and the controls that drive them."
+description              : "Mechanical engineering student at Cornell."
 
 # Theme and Style
 theme: jekyll-theme-minimal
