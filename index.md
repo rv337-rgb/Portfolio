@@ -5,6 +5,5 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I study mechanical engineering at Cornell and work on the Structures & Payloads
+subteam of CUAir, Cornell's unmanned air systems team.
